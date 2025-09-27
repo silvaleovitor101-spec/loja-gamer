@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Loja Gamer</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      position: relative;
+      width: 1366px; /* largura da imagem */
+    }
+    .container img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    /* Botões clicáveis */
+    .link {
+      position: absolute;
+      cursor: pointer;
+    }
+    .processadores {
+      top: 620px; left: 100px; width: 150px; height: 50px;
+    }
+    .placa {
+      top: 620px; left: 400px; width: 200px; height: 50px;
+    }
+    .monitor {
+      top: 620px; left: 750px; width: 150px; height: 50px;
+    }
+    .perifericos {
+      top: 620px; left: 1000px; width: 200px; height: 50px;
+    }
+    .cupons {
+      top: 50px; right: 50px; width: 150px; height: 80px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="Hardware.png" alt="Página de Vendas">
+    
+    <!-- Links -->
+    <a href="https://www.mercadolivre.com.br/social/lf20250917120246?matt_word=lf20250917120246&matt_tool=17878560&forceInApp=true&ref=BG6zSdMb5IdxFjNe89bnWG67j%2Fghoc7fUcRNEuhE74RjuJUdNatI2oGMr44S2gzf5J2HBUo0QXw4Q5XfQf%2FH0yyQNVabaGJkuy0LCxoY%2BcD%2FYBhWllNAThJwxb3bghp2QWwYRe5dwAbAQBjDSU2j6szEyHliWw%2BiT78T5%2FrbaY4lLAeq2epu7boIG5u3lsjMvuxGmuE%3D" target="_blank" class="link processadores"></a>
+    <a href="https://www.mercadolivre.com.br/social/lf20250917120246?matt_word=lf20250917120246&matt_tool=17878560&forceInApp=true&ref=BBtY24WTCUlD38m1wtmUJVeMZRq5VyG8RwFBvVIIrTuziHQqXt0yNEMpT1KBeF2rLCbeUQZCMjF2%2Bs9iQ7FvMqIxVLV6122Cp9%2FYqtcfvCWGjvqUd9i%2Bi08UOo3lkxZUVIQerCIt473Gr%2F%2FMxTWdaEMOYgKC7l67Z5%2B99RxSRxQzXqDrXAdwCpMCC9TcuW%2F49LL0QmU%3D" target="_blank" class="link placa"></a>
+    <a href="https://www.mercadolivre.com.br/social/lf20250917120246?matt_word=lf20250917120246&matt_tool=17878560&forceInApp=true&ref=BIVOakQ0Dx9AZLG6vebKsyxwdtAMndJi%2BcsvQOL%2F%2FfyVAUNpoNbqUPkmyrBxwygN9GQLm1%2Bf2q%2BXbhwOoC3b8r4uE3%2BWOVpvLvrn3cCWHKFzR6zOq8dMzxBCb96fCljDrpFXVYt8eZPvlC08mPb71kcFHH%2BAkbBJGfSZitElxwou61QwW0mulc3hy137i6FNHfLgelc%3D" target="_blank" class="link monitor"></a>
+    <a href="https://www.mercadolivre.com.br/social/lf20250917120246?matt_word=lf20250917120246&matt_tool=17878560&forceInApp=true&ref=BPpdAn4bZx70xoqUnkeEV9If56YZmskArclB5tW7RV7zUA1Mavcf5vHFmT37zkjeALQlafzljTH5gEKrTRiJDP7tL0zmPphniupJoPOYliRuyrrUtzBWMj7%2BrffGtyutGIWzxqakdL30Cz5ZBrfb64qwEkPYtrm4JDbc1HM8mkemw5s%2BvpN0OagyA1RkIptMg34YfJcn3exBw%2BlYaQ%3D%3D" target="_blank" class="link perifericos"></a>
+    <a href="https://www.kabum.com.br/cupons" target="_blank" class="link cupons"></a>
+  </div>
+</body>
+</html>
